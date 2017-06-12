@@ -4,3 +4,4 @@ http://stackoverflow.com/questions/37989341/how-to-connect-to-mysql-database-in-
 http://www.sgoliver.net/blog/acceso-a-servicios-web-rest-en-android-22/
 http://www.sgoliver.net/blog/acceso-a-servicios-web-rest-en-android-12/
 http://www.tutecentral.com/restful-api-for-android-part-1/
+https://msdn.microsoft.com/es-es/library/8wbhsy70(v=vs.100).aspx
